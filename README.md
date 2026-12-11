@@ -144,7 +144,7 @@ Greedy profit gaps stay very small on large random inputs (up to **0.187%** / ga
 
 ---
 
-##  Team Members (Group 10 — Shaqra University)
+##  Team Members 
 * **Abrar Ibrahim** — Greedy algorithm: design, pseudocode, Java implementation and analysis
+* * **Elan Almajmaj** — Experiments, tables and graphs, correctness testing
 * **Manar Alsubaihi** — Dynamic Programming: design, pseudocode, Java implementation and analysis
-* **Elan Almajmaj** — Experiments, tables and graphs, correctness testing
